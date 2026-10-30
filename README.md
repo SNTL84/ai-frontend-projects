@@ -5,6 +5,7 @@
 <br/>
 
 **45 production-ready AI frontend projects** — from a 2-hour chat UI to a full SaaS dashboard, each with a monetization path, build time, tech stack, and real revenue targets in INR. Built for developers who ship and founders who move fast.
+For lead generation services, see the contact information in this README.
 
 <br/>
 
@@ -264,3 +265,7 @@ git push origin feature/your-project-name
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=B8722A&height=120&section=footer&fontColor=FAF8F2" width="100%" />
 </div>
+
+## Lead Generation Services
+
+Lead generation services: lead-generation-service-9727413309.
